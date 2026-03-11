@@ -1,0 +1,52 @@
+2026-03-11 14:03:35,873 - db_helper - INFO - fetch monthly analytics
+2026-03-11 14:27:09,183 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 14:30:06,307 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 14:30:37,663 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 14:31:17,548 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 14:42:30,995 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 14:46:58,193 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 14:47:07,284 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 14:47:09,627 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 14:55:53,586 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 14:55:58,608 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 14:56:00,855 - db_helper - INFO - fetch expenses for date called with 2024-08-30
+2026-03-11 14:56:16,664 - db_helper - INFO - fetch expenses for date called with 2024-08-30
+2026-03-11 14:56:16,750 - db_helper - INFO - delete expenses called with date: 2024-08-30
+2026-03-11 14:56:16,777 - db_helper - INFO - insert expense called with date 2024-08-30 amount 10.0 category Food notes Mango
+2026-03-11 14:56:19,349 - db_helper - INFO - fetch expenses for date called with 2024-08-29
+2026-03-11 14:56:21,479 - db_helper - INFO - fetch expenses for date called with 2024-08-30
+2026-03-11 16:15:47,059 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 16:15:53,822 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:15:57,063 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:15:57,141 - db_helper - INFO - fetch categorical analytics called with start_date 2024-08-01 end_date 2024-08-02
+2026-03-11 16:16:17,084 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:16:17,151 - db_helper - INFO - fetch categorical analytics called with start_date 2024-08-01 end_date 2024-08-02
+2026-03-11 16:25:38,388 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:25:41,940 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:25:41,988 - db_helper - INFO - fetch categorical analytics called with start_date 2024-08-01 end_date 2024-08-02
+2026-03-11 16:27:35,815 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:27:37,587 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:27:37,668 - db_helper - INFO - fetch categorical analytics called with start_date 2024-08-01 end_date 2024-08-02
+2026-03-11 16:29:03,974 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:29:05,559 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:29:05,641 - db_helper - INFO - fetch categorical analytics called with start_date 2024-08-01 end_date 2024-08-02
+2026-03-11 16:29:34,602 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:29:38,737 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:29:38,813 - db_helper - INFO - fetch categorical analytics called with start_date 2024-08-01 end_date 2024-08-02
+2026-03-11 16:31:57,356 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:31:57,390 - db_helper - INFO - fetch categorical analytics called with start_date 2024-08-01 end_date 2024-08-02
+2026-03-11 16:40:04,322 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:40:04,359 - db_helper - INFO - fetch monthly analytics
+2026-03-11 16:40:17,079 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:40:17,152 - db_helper - INFO - fetch monthly analytics
+2026-03-11 16:41:02,497 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:41:02,551 - db_helper - INFO - fetch monthly analytics
+2026-03-11 16:42:04,246 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:42:04,323 - db_helper - INFO - fetch monthly analytics
+2026-03-11 16:42:17,944 - db_helper - INFO - fetch expenses for date called with 2024-08-02
+2026-03-11 16:42:17,999 - db_helper - INFO - fetch monthly analytics
+2026-03-11 17:08:52,993 - db_helper - INFO - fetch monthly analytics
+2026-03-11 17:11:14,627 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 17:11:14,684 - db_helper - INFO - fetch monthly analytics
+2026-03-11 17:12:00,945 - db_helper - INFO - fetch expenses for date called with 2024-08-01
+2026-03-11 17:12:00,992 - db_helper - INFO - fetch monthly analytics
